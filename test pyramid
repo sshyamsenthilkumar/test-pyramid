@@ -1,0 +1,61 @@
+          TEST PYRAMID
+
+1, IMPORTANT OF TEST PYRAMID:
+        Faster feedback:
+
+           > The large number of fast unit tests provides immediate feedback to developers,
+
+        Improved Coverage:
+           > Unit tests cover more code paths, ensuring better overall coverage.
+ 
+        Easier Maintenance:
+           > Unit tests are easier to maintain and update than E2E tests.
+ 
+        Cost-Effective:
+           > Unit tests are cheaper to write and run than E2E tests.
+
+         More reliable:
+           > The pyramid creates a strong foundation of reliable unit tests, leading to more stable integration and end-to-end tests.
+
+        Faster Feedback Loops
+            > When conducting activities such as continuous integration, test automation, and real-time monitoring, teams can quickly
+       identify and resolve issues, leading to improved software quality, shorter development cycles, and increased collaboration.
+
+ 
+
+ 2, . Which of the Agile Quadrant is suitable for Manual? Give proper reason behind choosing the Quadrant?
+
+         Agile Test Quadrants:
+              > Agile Testing Quadrants are a practical tool for sorting testing types into four categories.
+              > They help testers decide what to test and how to do it, considering exhaustive testing is impossible.
+
+            Technology Facing :
+                > This quadrant is all about supporting the team from a technological angle.
+                > It centers on testing the code through unit tests and component tests.
+ 
+            Business Facing :
+                > the focus shifts to supporting the team from a business perspective.
+                > Testing activities revolve around business rules, employing functional tests, examples, story tests, prototypes, and simulations.
+
+           Supporting the Team :
+                > It includes exploratory testing, scenarios, usability testing, user acceptance testing, and alpha and beta testing.
+
+           Critique Product :
+                > It recommends using performance testing, load testing, security testing, and various “linty” testing types such as accessibility,
+           reliability, and portability.
+
+
+3,  Which layer of Test Pyramid is easier to Test and earlier bug detection? Explain the same in detail ?
+
+        EARLIER BUG DETECTION :
+
+               > Early error detection is critical to ensuring high-quality software and an efficient development process.
+ 
+               > such as unit testing, continuous integration, and code reviews, teams can identify and resolve errors early, 
+          resulting in cost savings, improved product quality, and increased team collaboration.
+ 
+               > This proactive approach contributes to the success of software projects and the satisfaction of both developers and users.
+
+       Test Pyramid is easier to Test :
+              The Test Pyramid is a software testing concept that suggests how many tests should be written at each testing level.
+        It makes testing easier, faster, and cheaper.
